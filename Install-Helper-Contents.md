@@ -41,5 +41,7 @@
 
   [[5.2] MEI API](https://github.com/ksearcy/MicroMarket/wiki/%5B5.2%5D-Mei-Api)
 
-  [[5.3] Coinco USB](https://github.com/ksearcy/MicroMarket/wiki/%5B5.3%5D-Coinco-Usb)</br>
-  [[5.3] Coinco USB](https://github.com/ksearcy/MicroMarket/wiki/%5B5.4%5D-iSocket)</br>
+  [[5.3] Coinco USB](https://github.com/ksearcy/MicroMarket/wiki/%5B5.3%5D-Coinco-Usb)
+
+  [[5.3] Coinco USB](https://github.com/ksearcy/MicroMarket/wiki/%5B5.4%5D-iSocket)
+
